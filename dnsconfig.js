@@ -86,6 +86,9 @@ D("betterinformatics.com", REG_NONE,
     // Monitoring hosted on Tardis
     A("mon", tardis, CF_PROXY_ON),
 
+    // Kubernetes control plane hosted on Tardis
+    A("k8s", tardis, CF_PROXY_ON),
+
     // Welcome page by Angus Pearson
     // https://github.com/compsoc-edinburgh/bi-welcome
     CNAME("welcome", "betterinformatics.github.io."),
